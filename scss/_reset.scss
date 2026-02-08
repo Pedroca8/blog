@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    outline: none;
 }
 img{
     max-width: 100%;
@@ -18,6 +19,7 @@ html{
 body{
     font-family: 'Atyp BL Text',sans-serif;
     font-size: 1rem;
+    background-color: var(--gray-scale-01);
 }
 a{
     text-decoration: none;

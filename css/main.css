@@ -1,3 +1,14 @@
+:root {
+  --pink: #F67ACB;
+  --purple: #5B1FA6;
+  --gray-scale-01: #050110;
+  --gray-scale-02: #0F0C1B;
+  --gray-scale-03: #3F3D49;
+  --gray-scale-04: #57555F;
+  --gray-scale-05: #9995A6;
+  --gray-scale-06: #ACB4BF;
+}
+
 @font-face {
   font-family: "Atyp BL Text";
   src: url("../fonts/AtypBLText-Regular.woff2") format("woff2"), url("../fonts/AtypBLText-Regular.woff") format("woff");
@@ -30,6 +41,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  outline: none;
 }
 
 img {
@@ -50,6 +62,7 @@ html {
 body {
   font-family: "Atyp BL Text", sans-serif;
   font-size: 1rem;
+  background-color: var(--gray-scale-01);
 }
 
 a {
@@ -66,4 +79,117 @@ h1 {
   max-width: 121.6rem;
   margin: 0 auto;
   padding: 0 1.5rem;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 3.2rem;
+}
+
+h3 {
+  font-size: 2.8rem;
+}
+
+h4 {
+  font-size: 2.4rem;
+}
+
+h5 {
+  font-size: 2rem;
+}
+
+h6 {
+  font-size: 1.8rem;
+}
+
+p {
+  font-size: 1.8rem;
+}
+
+a {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--purple);
+}
+
+ul li {
+  font-size: 1.8rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: var(--gray-scale-01);
+  color: white;
+}
+
+p, li {
+  font-weight: 400;
+  color: var(--gray-scale-03);
+}
+
+.item-categorie {
+  display: flex;
+  align-items: center;
+}
+.item-categorie:hover span {
+  color: var(--pink);
+}
+.item-categorie span {
+  opacity: 0.7;
+  color: #fff;
+  font-size: 1.4rem;
+  line-height: 150%;
+  font-weight: 400;
+  margin-left: 8px;
+  transition: color 0.3s ease;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 28rem;
+  height: 3.6rem;
+}
+.search input {
+  flex: 1;
+  height: 100%;
+  background-color: transparent;
+  border: 1px solid rgba(153, 149, 166, 0.25);
+  border-radius: 4px 0 0 4px;
+  padding: 0 1.6rem;
+  color: #fff;
+  font-family: "Atpy BL Text", sans-serif;
+  transition: border 0.3s ease;
+}
+.search input::-moz-placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.search input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+.search input:focus {
+  border: 1px solid var(--pink);
+}
+.search button {
+  width: 3.6rem;
+  height: 3.6rem;
+  background-color: var(--pink);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 4px;
+  transition: filter 0.3s ease;
+  margin-left: -5px;
+}
+.search button:hover {
+  filter: brightness(0.8);
 }/*# sourceMappingURL=main.css.map */
